@@ -6,7 +6,7 @@
   /* корень сайта - папка script.js: страницы классов лежат уровнем ниже */
   var BASE = cur ? cur.src.replace(/script\.js.*$/, '') : '';
   var PAGE = root.getAttribute('data-page');
-  var WA = 'https://wa.me/77766666648?text=';
+  var WA = 'https://wa.me/77020202050?text=';
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var G = window.gsap, ST = window.ScrollTrigger;
   var anim = !!(G && ST) && !reduce;

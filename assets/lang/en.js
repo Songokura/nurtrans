@@ -63,7 +63,7 @@ window.SITE_EN = {
   "rq.tpl": "Hello! A request from the website. Name: {name}. Rental: {cls}. Number of guests: {guests}. Date and time: {dt}. Route: {route}",
   "ct.kicker": "Contacts", "ct.h2": "NUR-TRANS contacts",
   "ct.tel": "Phone", "ct.wa": "WhatsApp and Telegram", "ct.mail": "Email", "ct.addr": "Address", "ct.addrv": "Astana, Zhaidarman 2/1, office 6",
-  "ct.hours": "Working hours", "ct.hoursv": "daily, around the clock",
+  "ct.ceo": "General director's number", "ct.hours": "Working hours", "ct.hoursv": "daily, around the clock",
   "ct.bwa": "Message on WhatsApp", "ct.btg": "Message on Telegram", "ct.b2gis": "Open in 2GIS",
   "ft.about": "NUR-TRANS - transport company. Astana, Almaty, Shymkent and other cities of Kazakhstan, since 2017.",
   "wa.common": "Hello! I am interested in renting a car. Date: , time: , route:",
